@@ -1,0 +1,10 @@
+return function(hi, c, _opts)
+  hi(0, "GitSignsAdd",              { fg = c.git_add })
+  hi(0, "GitSignsChange",           { fg = c.git_change })
+  hi(0, "GitSignsDelete",           { fg = c.git_delete })
+  hi(0, "GitSignsUntracked",        { fg = c.fg_subtle })
+  hi(0, "GitSignsAddInline",        { fg = c.bg, bg = c.git_add })
+  hi(0, "GitSignsChangeInline",     { fg = c.bg, bg = c.git_change })
+  hi(0, "GitSignsDeleteInline",     { fg = c.bg, bg = c.git_delete })
+  hi(0, "GitSignsCurrentLineBlame", { fg = c.fg_dark, italic = true })
+end

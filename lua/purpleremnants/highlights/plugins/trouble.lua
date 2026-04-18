@@ -1,0 +1,12 @@
+return function(hi, c, _opts)
+  hi(0, "TroubleNormal",        { fg = c.fg,       bg = c.bg_sidebar })
+  hi(0, "TroubleText",          { fg = c.fg_muted })
+  hi(0, "TroubleCount",         { fg = c.purple,   bg = c.bg_select })
+  hi(0, "TroubleIndent",        { fg = c.border })
+  hi(0, "TroubleLocation",      { fg = c.fg_subtle })
+  hi(0, "TroubleFoldIcon",      { fg = c.purple })
+  hi(0, "TroubleSignError",     { fg = c.red })
+  hi(0, "TroubleSignWarning",   { fg = c.yellow })
+  hi(0, "TroubleSignInformation",{ fg = c.blue })
+  hi(0, "TroubleSignHint",      { fg = c.fg_muted })
+end

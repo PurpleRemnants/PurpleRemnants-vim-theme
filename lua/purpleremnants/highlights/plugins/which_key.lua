@@ -1,0 +1,11 @@
+return function(hi, c, _opts)
+  hi(0, "WhichKey",          { fg = c.purple })
+  hi(0, "WhichKeyGroup",     { fg = c.type,    bold = true })
+  hi(0, "WhichKeyDesc",      { fg = c.fg_muted })
+  hi(0, "WhichKeySeparator", { fg = c.fg_dark })
+  hi(0, "WhichKeyValue",     { fg = c.fg_subtle })
+  hi(0, "WhichKeyNormal",    { fg = c.fg,      bg = c.bg_float })
+  hi(0, "WhichKeyFloat",     { bg = c.bg_float })
+  hi(0, "WhichKeyBorder",    { fg = c.border,  bg = c.bg_float })
+  hi(0, "WhichKeyTitle",     { fg = c.purple,  bg = c.bg_float, bold = true })
+end

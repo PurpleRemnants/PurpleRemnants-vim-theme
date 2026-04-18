@@ -1,0 +1,12 @@
+return function(hi, c, _opts)
+  hi(0, "TelescopeBorder",         { fg = c.border,  bg = c.bg_float })
+  hi(0, "TelescopeNormal",         { fg = c.fg,      bg = c.bg_float })
+  hi(0, "TelescopePromptBorder",   { fg = c.purple,  bg = c.bg_float })
+  hi(0, "TelescopePromptNormal",   { fg = c.fg,      bg = c.bg_float })
+  hi(0, "TelescopePromptPrefix",   { fg = c.purple })
+  hi(0, "TelescopeSelection",      { fg = c.fg,      bg = c.bg_select })
+  hi(0, "TelescopeSelectionCaret", { fg = c.purple })
+  hi(0, "TelescopeMatching",       { fg = c.yellow,  bold = true })
+  hi(0, "TelescopeResultsBorder",  { fg = c.border,  bg = c.bg_float })
+  hi(0, "TelescopePreviewBorder",  { fg = c.border,  bg = c.bg_float })
+end

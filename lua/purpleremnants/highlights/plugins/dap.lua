@@ -1,0 +1,27 @@
+return function(hi, c, _opts)
+  -- nvim-dap
+  hi(0, "DapBreakpoint",               { fg = c.red })
+  hi(0, "DapBreakpointCondition",      { fg = c.yellow })
+  hi(0, "DapBreakpointRejected",       { fg = c.fg_subtle })
+  hi(0, "DapLogPoint",                 { fg = c.blue })
+  hi(0, "DapStopped",                  { fg = c.green })
+  hi(0, "DapStoppedLine",              { bg = c.diff_add_bg })
+
+  -- nvim-dap-ui
+  hi(0, "DapUIScope",                  { fg = c.purple,   bold = true })
+  hi(0, "DapUIType",                   { fg = c.type })
+  hi(0, "DapUIValue",                  { fg = c.fg })
+  hi(0, "DapUIModifiedValue",          { fg = c.yellow,   bold = true })
+  hi(0, "DapUIDecoration",             { fg = c.border })
+  hi(0, "DapUIThread",                 { fg = c.green })
+  hi(0, "DapUIStoppedThread",          { fg = c.purple,   bold = true })
+  hi(0, "DapUISource",                 { fg = c.func })
+  hi(0, "DapUILineNumber",             { fg = c.number })
+  hi(0, "DapUIFloatBorder",            { fg = c.border,   bg = c.bg_float })
+  hi(0, "DapUIWatchesEmpty",           { fg = c.fg_subtle })
+  hi(0, "DapUIWatchesValue",           { fg = c.green })
+  hi(0, "DapUIWatchesError",           { fg = c.red })
+  hi(0, "DapUIBreakpointsPath",        { fg = c.func })
+  hi(0, "DapUIBreakpointsInfo",        { fg = c.green })
+  hi(0, "DapUIBreakpointsCurrentLine", { fg = c.yellow,   bold = true })
+end

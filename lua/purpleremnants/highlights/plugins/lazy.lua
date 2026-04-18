@@ -1,0 +1,11 @@
+return function(hi, c, _opts)
+  hi(0, "LazyNormal",        { fg = c.fg,     bg = c.bg_float })
+  hi(0, "LazyBorder",        { fg = c.border, bg = c.bg_float })
+  hi(0, "LazyButton",        { fg = c.fg,     bg = c.bg_select })
+  hi(0, "LazyButtonActive",  { fg = c.bg,     bg = c.purple,  bold = true })
+  hi(0, "LazyH1",            { fg = c.bg,     bg = c.purple,  bold = true })
+  hi(0, "LazyH2",            { fg = c.purple, bold = true })
+  hi(0, "LazySpecial",       { fg = c.blue })
+  hi(0, "LazyProgressDone",  { fg = c.green })
+  hi(0, "LazyProgressTodo",  { fg = c.fg_dark })
+end

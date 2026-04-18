@@ -1,0 +1,10 @@
+return function(hi, c, _opts)
+  hi(0, "DashboardHeader",   { fg = c.purple })
+  hi(0, "DashboardCenter",   { fg = c.fg })
+  hi(0, "DashboardShortCut", { fg = c.type })
+  hi(0, "DashboardFooter",   { fg = c.fg_dark,  italic = true })
+  hi(0, "AlphaHeader",       { fg = c.purple })
+  hi(0, "AlphaButtons",      { fg = c.fg })
+  hi(0, "AlphaShortcut",     { fg = c.type })
+  hi(0, "AlphaFooter",       { fg = c.fg_dark,  italic = true })
+end

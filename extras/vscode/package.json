@@ -1,0 +1,49 @@
+{
+  "name": "purpleremnants",
+  "displayName": "PurpleRemnants",
+  "description": "A purple-dominant color theme with film-grain warmth. Four variants: default (dark warm), dawn (light), dusk (dark cold), ember (dark crimson).",
+  "version": "1.0.0",
+  "publisher": "PurpleRemnants",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "purple",
+    "dark",
+    "light"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "PurpleRemnants",
+        "uiTheme": "vs-dark",
+        "path": "./purpleremnants-default.json"
+      },
+      {
+        "label": "PurpleRemnants Dawn",
+        "uiTheme": "vs",
+        "path": "./purpleremnants-dawn.json"
+      },
+      {
+        "label": "PurpleRemnants Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./purpleremnants-dusk.json"
+      },
+      {
+        "label": "PurpleRemnants Ember",
+        "uiTheme": "vs-dark",
+        "path": "./purpleremnants-ember.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PurpleRemnants/PurpleRemnants-vim-theme"
+  }
+}
